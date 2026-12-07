@@ -1,0 +1,53 @@
+{
+  "name": "korean-bid-notice",
+  "version": "1.0.0",
+  "description": "공공 입찰 기회와 낙찰 경쟁 상황을 분석하는 Node.js 라이브러리 | Analyze Korean public bidding opportunities and award competition.",
+  "keywords": [
+    "korean",
+    "korea",
+    "bid-notice",
+    "public-procurement",
+    "tender",
+    "입찰공고",
+    "낙찰분석",
+    "입찰기회",
+    "조달",
+    "공공입찰",
+    "수주분석",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/bid_notice?utm_source=npm&utm_medium=lib&utm_campaign=korean-bid-notice",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-bid-notice.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-bid-notice/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
